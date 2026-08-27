@@ -50,7 +50,7 @@ const handleDeleteExpense = async (id) => {
 
 <template>
   <div class="table-container">
-    <h2>Таблица расходов</h2>
+    <h2 class="h2__var">Таблица расходов</h2>
     <div class="table-scroll">
       <table>
         <thead>
@@ -91,6 +91,10 @@ const handleDeleteExpense = async (id) => {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.13);
   padding: 20px;
   overflow: hidden;
+
+  .h2__var {
+    padding: 12px 16px;
+  }
 
   .table-scroll {
     max-height: 500px;
